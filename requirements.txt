@@ -1,0 +1,36 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langchain-community
+langchain-pinecone
+openai
+tiktoken
+pinecone-client
+pydantic
+python-docx
+requests
+aiofiles
+python-multipart
+
+fastapi
+uvicorn[standard]
+
+# LangChain core and integrations
+langchain
+langchain-community
+langchain-pinecone
+langchain-google-genai      # ✅ For GoogleGenerativeAIEmbeddings
+
+# Google + Pinecone clients
+google-generativeai         # ✅ Gemini API support
+pinecone-client             # ✅ Pinecone vector DB
+
+# Supporting utilities
+tiktoken                    # For token counting
+pydantic                    # Data models (included with FastAPI)
+requests                    # HTTP requests
+python-dotenv               # For loading .env
+aiofiles                    # For async file uploads
+python-multipart            # For handling multipart/form-data
+python-docx                 # For parsing DOCX files
